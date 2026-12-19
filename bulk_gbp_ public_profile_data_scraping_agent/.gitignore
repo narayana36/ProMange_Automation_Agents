@@ -1,0 +1,11 @@
+.env
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+.streamlit/cache/
+*.log
+output*.xlsx
+GBP_Report.xlsx

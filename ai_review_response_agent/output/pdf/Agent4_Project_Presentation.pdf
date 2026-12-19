@@ -1,0 +1,580 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R] /Count 8 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 927 >>
+stream
+0.063 0.141 0.227 rg
+0 0 960 540 re f
+0.294 0.820 0.722 rg
+BT /F2 12 Tf 1 0 0 1 58 471 Tm (PROMANAGE  /  AGENT 4) Tj ET
+0.976 0.984 0.992 rg
+BT /F2 50 Tf 1 0 0 1 58 348 Tm (AI review) Tj ET
+0.294 0.820 0.722 rg
+BT /F2 50 Tf 1 0 0 1 58 292 Tm (response agent) Tj ET
+0.780 0.850 0.900 rg
+BT /F1 21 Tf 1 0 0 1 60 237 Tm (A workflow for contextual replies, uniqueness checks, human) Tj ET
+0.780 0.850 0.900 rg
+BT /F1 21 Tf 1 0 0 1 60 208 Tm (approval, and optional Google Business Profile publishing.) Tj ET
+0.294 0.820 0.722 rg
+60 150 66 4 re f
+0.976 0.984 0.992 rg
+BT /F1 17 Tf 1 0 0 1 60 115 Tm (Excel intake  >  tailored draft  >  human approval  >  optional GBP reply) Tj ET
+0.680 0.770 0.840 rg
+BT /F1 11 Tf 1 0 0 1 60 45 Tm (Project overview  |  requirements brief, Agent 4, pages 7-11) Tj ET
+0.220 0.320 0.420 RG
+0.7 w 54 34 m 906 34 l S
+0.690 0.760 0.820 rg
+BT /F1 9 Tf 1 0 0 1 54 17 Tm (Agent 4 project  |  01 / 08) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2444 >>
+stream
+0.969 0.976 0.984 rg
+0 0 960 540 re f
+0.031 0.490 0.447 rg
+BT /F2 11 Tf 1 0 0 1 54 492 Tm (PURPOSE) Tj ET
+0.078 0.149 0.239 rg
+BT /F2 31 Tf 1 0 0 1 54 448 Tm (Respond to the review, not just the rating) Tj ET
+0.031 0.490 0.447 rg
+54 429 62 3 re f
+0.839 0.878 0.902 RG
+0.7 w 54 34 m 906 34 l S
+0.322 0.396 0.475 rg
+BT /F1 9 Tf 1 0 0 1 54 17 Tm (Agent 4 project  |  02 / 08) Tj ET
+0.078 0.149 0.239 rg
+BT /F2 22 Tf 1 0 0 1 56 375 Tm (The agent uses what the customer) Tj ET
+0.078 0.149 0.239 rg
+BT /F2 22 Tf 1 0 0 1 56 344 Tm (actually said to draft a) Tj ET
+0.078 0.149 0.239 rg
+BT /F2 22 Tf 1 0 0 1 56 313 Tm (concise, professional reply in) Tj ET
+0.078 0.149 0.239 rg
+BT /F2 22 Tf 1 0 0 1 56 282 Tm (the selected language and brand) Tj ET
+0.078 0.149 0.239 rg
+BT /F2 22 Tf 1 0 0 1 56 251 Tm (voice.) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 15 Tf 1 0 0 1 56 206 Tm (It supports positive, negative, neutral, and mixed) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 15 Tf 1 0 0 1 56 185 Tm (reviews. Negative or sensitive cases are flagged) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 15 Tf 1 0 0 1 56 164 Tm (for a person to review before approval.) Tj ET
+0.839 0.878 0.902 RG
+1 w 504 405 m 504 76 l S
+0.031 0.490 0.447 rg
+BT /F2 12 Tf 1 0 0 1 548 388 Tm (REVIEW CONTEXT) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 15 Tf 1 0 0 1 548 351 Tm (-) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 566 351.0 Tm (Review text and star rating) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 15 Tf 1 0 0 1 548 319.75 Tm (-) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 566 319.75 Tm (Business, brand, GBP location ID, and) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 566 299.5 Tm (category) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 15 Tf 1 0 0 1 548 268.25 Tm (-) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 566 268.25 Tm (Optional reviewer name and review date) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 12 Tf 1 0 0 1 548 218 Tm (WRITING CONTROLS) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 15 Tf 1 0 0 1 548 181 Tm (-) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 566 181.0 Tm (Reply language and brand tone) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 15 Tf 1 0 0 1 548 150.75 Tm (-) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 566 150.75 Tm (Brand-specific instructions) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 15 Tf 1 0 0 1 548 120.5 Tm (-) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 566 120.5 Tm (Optional response structure or) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 566 100.25 Tm (template guidance) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 3178 >>
+stream
+0.969 0.976 0.984 rg
+0 0 960 540 re f
+0.031 0.490 0.447 rg
+BT /F2 11 Tf 1 0 0 1 54 492 Tm (WORKFLOW) Tj ET
+0.078 0.149 0.239 rg
+BT /F2 31 Tf 1 0 0 1 54 448 Tm (From review file to an audited reply) Tj ET
+0.031 0.490 0.447 rg
+54 429 62 3 re f
+0.839 0.878 0.902 RG
+0.7 w 54 34 m 906 34 l S
+0.322 0.396 0.475 rg
+BT /F1 9 Tf 1 0 0 1 54 17 Tm (Agent 4 project  |  03 / 08) Tj ET
+0.031 0.490 0.447 rg
+54 387 128 3 re f
+0.031 0.490 0.447 rg
+BT /F2 12 Tf 1 0 0 1 54 359 Tm (01) Tj ET
+0.078 0.149 0.239 rg
+BT /F2 17 Tf 1 0 0 1 54 324 Tm (Upload) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 12 Tf 1 0 0 1 54 291 Tm (Excel workbook) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 12 Tf 1 0 0 1 54 274 Tm (\(.xlsx\)) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 14 Tf 1 0 0 1 183 325 Tm (>) Tj ET
+0.031 0.490 0.447 rg
+196 387 128 3 re f
+0.031 0.490 0.447 rg
+BT /F2 12 Tf 1 0 0 1 196 359 Tm (02) Tj ET
+0.078 0.149 0.239 rg
+BT /F2 17 Tf 1 0 0 1 196 324 Tm (Select) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 12 Tf 1 0 0 1 196 291 Tm (Choose rows with +) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 12 Tf 1 0 0 1 196 274 Tm (/ -) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 14 Tf 1 0 0 1 325 325 Tm (>) Tj ET
+0.031 0.490 0.447 rg
+338 387 128 3 re f
+0.031 0.490 0.447 rg
+BT /F2 12 Tf 1 0 0 1 338 359 Tm (03) Tj ET
+0.078 0.149 0.239 rg
+BT /F2 17 Tf 1 0 0 1 338 324 Tm (Analyze) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 12 Tf 1 0 0 1 338 291 Tm (Sentiment and) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 12 Tf 1 0 0 1 338 274 Tm (review context) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 14 Tf 1 0 0 1 467 325 Tm (>) Tj ET
+0.031 0.490 0.447 rg
+480 387 128 3 re f
+0.031 0.490 0.447 rg
+BT /F2 12 Tf 1 0 0 1 480 359 Tm (04) Tj ET
+0.078 0.149 0.239 rg
+BT /F2 17 Tf 1 0 0 1 480 324 Tm (Draft) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 12 Tf 1 0 0 1 480 291 Tm (Compare history and) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 12 Tf 1 0 0 1 480 274 Tm (run guardrails) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 14 Tf 1 0 0 1 609 325 Tm (>) Tj ET
+0.031 0.490 0.447 rg
+622 387 128 3 re f
+0.031 0.490 0.447 rg
+BT /F2 12 Tf 1 0 0 1 622 359 Tm (05) Tj ET
+0.078 0.149 0.239 rg
+BT /F2 17 Tf 1 0 0 1 622 324 Tm (Approve) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 12 Tf 1 0 0 1 622 291 Tm (Human edits,) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 12 Tf 1 0 0 1 622 274 Tm (approves, or) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 12 Tf 1 0 0 1 622 257 Tm (rejects) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 14 Tf 1 0 0 1 751 325 Tm (>) Tj ET
+0.031 0.490 0.447 rg
+764 387 128 3 re f
+0.031 0.490 0.447 rg
+BT /F2 12 Tf 1 0 0 1 764 359 Tm (06) Tj ET
+0.078 0.149 0.239 rg
+BT /F2 17 Tf 1 0 0 1 764 324 Tm (Publish) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 12 Tf 1 0 0 1 764 291 Tm (Optional, after) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 12 Tf 1 0 0 1 764 274 Tm (separate) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 12 Tf 1 0 0 1 764 257 Tm (confirmation) Tj ET
+0.839 0.878 0.902 RG
+1 w 54 217 m 906 217 l S
+0.031 0.490 0.447 rg
+BT /F2 12 Tf 1 0 0 1 56 179 Tm (STATUS IS RECORDED AT EACH STAGE) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 17 Tf 1 0 0 1 56 145 Tm (Generated response, guardrail state, approval decision, publishing state, timestamps, and) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 17 Tf 1 0 0 1 56 121 Tm (user-friendly error details are stored in SQLite and included in reports.) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 2492 >>
+stream
+0.969 0.976 0.984 rg
+0 0 960 540 re f
+0.031 0.490 0.447 rg
+BT /F2 11 Tf 1 0 0 1 54 492 Tm (PERSONALIZATION AND UNIQUENESS) Tj ET
+0.078 0.149 0.239 rg
+BT /F2 31 Tf 1 0 0 1 54 448 Tm (Use context, then compare before returning a draft) Tj ET
+0.031 0.490 0.447 rg
+54 429 62 3 re f
+0.839 0.878 0.902 RG
+0.7 w 54 34 m 906 34 l S
+0.322 0.396 0.475 rg
+BT /F1 9 Tf 1 0 0 1 54 17 Tm (Agent 4 project  |  04 / 08) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 12 Tf 1 0 0 1 56 387 Tm (CONTEXT PASSED TO GENERATION) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 15 Tf 1 0 0 1 56 351 Tm (-) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 74 351.0 Tm (Review text and rating) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 15 Tf 1 0 0 1 56 320.75 Tm (-) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 74 320.75 Tm (Business, brand, location ID, and category) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 15 Tf 1 0 0 1 56 290.5 Tm (-) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 74 290.5 Tm (Selected language, tone, brand guidance, and) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 74 270.25 Tm (response structure) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 15 Tf 1 0 0 1 56 240.0 Tm (-) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 74 240.0 Tm (Recent replies; email and phone details are) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 74 219.75 Tm (redacted) Tj ET
+0.839 0.878 0.902 RG
+1 w 494 405 m 494 82 l S
+0.031 0.490 0.447 rg
+BT /F2 12 Tf 1 0 0 1 538 387 Tm (RECENT REPLY HISTORY) Tj ET
+0.078 0.149 0.239 rg
+BT /F2 46 Tf 1 0 0 1 538 320 Tm (200) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 15 Tf 1 0 0 1 538 296 Tm (most recent generated replies compared) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 15 Tf 1 0 0 1 538 275 Tm (across stores and brands) Tj ET
+0.078 0.149 0.239 rg
+BT /F2 38 Tf 1 0 0 1 538 201 Tm (4) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 14 Tf 1 0 0 1 590 220 Tm (generation attempts per row when a) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 14 Tf 1 0 0 1 590 201 Tm (draft is too similar) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 29 Tf 1 0 0 1 538 141 Tm (1 - s) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 14 Tf 1 0 0 1 620 152 Tm (uniqueness score, where s is the) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 14 Tf 1 0 0 1 620 133 Tm (maximum similarity score) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 12 Tf 1 0 0 1 538 103 Tm (Optional Gemini embeddings compare up to 30 replies.) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 12 Tf 1 0 0 1 538 86 Tm (If embeddings are unavailable, the agent falls back) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 12 Tf 1 0 0 1 538 69 Tm (to local TF-IDF similarity.) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 2342 >>
+stream
+0.969 0.976 0.984 rg
+0 0 960 540 re f
+0.031 0.490 0.447 rg
+BT /F2 11 Tf 1 0 0 1 54 492 Tm (GUARDRAILS AND APPROVAL) Tj ET
+0.078 0.149 0.239 rg
+BT /F2 31 Tf 1 0 0 1 54 448 Tm (Keep sensitive cases under human control) Tj ET
+0.031 0.490 0.447 rg
+54 429 62 3 re f
+0.839 0.878 0.902 RG
+0.7 w 54 34 m 906 34 l S
+0.322 0.396 0.475 rg
+BT /F1 9 Tf 1 0 0 1 54 17 Tm (Agent 4 project  |  05 / 08) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 12 Tf 1 0 0 1 56 385 Tm (FLAG FOR HUMAN REVIEW) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 15 Tf 1 0 0 1 56 346 Tm (-) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 74 346.0 Tm (Negative or mixed sentiment) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 15 Tf 1 0 0 1 56 313.75 Tm (-) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 74 313.75 Tm (Legal, medical, financial, refund, or other) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 74 293.5 Tm (sensitive concerns) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 15 Tf 1 0 0 1 56 261.25 Tm (-) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 74 261.25 Tm (Abusive language or a reply above the) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 74 241.0 Tm (similarity threshold) Tj ET
+0.839 0.878 0.902 RG
+1 w 490 402 m 490 179 l S
+0.031 0.490 0.447 rg
+BT /F2 12 Tf 1 0 0 1 536 385 Tm (BLOCK UNSAFE APPROVAL) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 15 Tf 1 0 0 1 536 346 Tm (-) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 554 346.0 Tm (Empty responses) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 15 Tf 1 0 0 1 536 313.75 Tm (-) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 554 313.75 Tm (Unsupported promises or claims about) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 554 293.5 Tm (actions already taken) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 15 Tf 1 0 0 1 536 261.25 Tm (-) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 554 261.25 Tm (Customer email addresses or phone) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 554 241.0 Tm (numbers in a reply) Tj ET
+0.031 0.490 0.447 rg
+56 82 4 64 re f
+0.078 0.149 0.239 rg
+BT /F1 16 Tf 1 0 0 1 76 126 Tm (Flagged replies need explicit human acknowledgment. Approval records the actor, time,) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 16 Tf 1 0 0 1 76 103 Tm (original response, edited response, and whether a flagged reply was manually approved.) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 12 Tf 1 0 0 1 76 64 Tm (Rules reduce risk; they do not replace human judgment.) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 2420 >>
+stream
+0.969 0.976 0.984 rg
+0 0 960 540 re f
+0.031 0.490 0.447 rg
+BT /F2 11 Tf 1 0 0 1 54 492 Tm (TRY IT) Tj ET
+0.078 0.149 0.239 rg
+BT /F2 31 Tf 1 0 0 1 54 448 Tm (Test the workflow with the sample workbook) Tj ET
+0.031 0.490 0.447 rg
+54 429 62 3 re f
+0.839 0.878 0.902 RG
+0.7 w 54 34 m 906 34 l S
+0.322 0.396 0.475 rg
+BT /F1 9 Tf 1 0 0 1 54 17 Tm (Agent 4 project  |  06 / 08) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 12 Tf 1 0 0 1 56 385 Tm (01  UPLOAD) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 56 351 Tm (Use sample_reviews.xlsx or) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 56 330 Tm (another Excel workbook.) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 12 Tf 1 0 0 1 346 385 Tm (02  SELECT) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 346 351 Tm (Choose any row count from 1 to) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 346 330 Tm (the uploaded record count. The) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 346 309 Tm (data preview is hidden by) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 346 288 Tm (default.) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 12 Tf 1 0 0 1 650 385 Tm (03  PROCESS) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 650 351 Tm (Demo mode makes no Gemini) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 650 330 Tm (calls. Inspect the run report) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 650 309 Tm (and approval tab.) Tj ET
+0.839 0.878 0.902 RG
+1 w 56 274 m 904 274 l S
+0.031 0.490 0.447 rg
+BT /F2 12 Tf 1 0 0 1 56 235 Tm (LANGUAGE OPTIONS) Tj ET
+0.078 0.149 0.239 rg
+BT /F2 17 Tf 1 0 0 1 56 200 Tm (English, Telugu, Tamil, Kannada,) Tj ET
+0.078 0.149 0.239 rg
+BT /F2 17 Tf 1 0 0 1 56 176 Tm (Malayalam, or a custom language) Tj ET
+0.078 0.149 0.239 rg
+BT /F2 17 Tf 1 0 0 1 56 152 Tm (under Others.) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 12 Tf 1 0 0 1 506 235 Tm (LIVE GENERATION) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 506 202 Tm (Set GEMINI_API_KEY in .env, turn off Demo mode,) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 506 181 Tm (and select a model. Semantic mode makes) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 15 Tf 1 0 0 1 506 160 Tm (additional API calls and can consume quota.) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 13 Tf 1 0 0 1 56 103 Tm (The workbook has 10 fictional records, including Good, Excellent, Good Staff, and Nice Service. In Demo mode those four) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 13 Tf 1 0 0 1 56 85 Tm (examples have distinct illustrative replies.) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 2244 >>
+stream
+0.969 0.976 0.984 rg
+0 0 960 540 re f
+0.031 0.490 0.447 rg
+BT /F2 11 Tf 1 0 0 1 54 492 Tm (GOOGLE BUSINESS PROFILE) Tj ET
+0.078 0.149 0.239 rg
+BT /F2 31 Tf 1 0 0 1 54 448 Tm (Publishing is optional and follows approval) Tj ET
+0.031 0.490 0.447 rg
+54 429 62 3 re f
+0.839 0.878 0.902 RG
+0.7 w 54 34 m 906 34 l S
+0.322 0.396 0.475 rg
+BT /F1 9 Tf 1 0 0 1 54 17 Tm (Agent 4 project  |  07 / 08) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 12 Tf 1 0 0 1 56 381 Tm (APPROVE) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 14 Tf 1 0 0 1 56 348 Tm (A human approves the final) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 14 Tf 1 0 0 1 56 328 Tm (edited response in the app.) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 12 Tf 1 0 0 1 322 381 Tm (CONFIRM) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 14 Tf 1 0 0 1 322 348 Tm (A separate action confirms) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 14 Tf 1 0 0 1 322 328 Tm (the reply may appear) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 14 Tf 1 0 0 1 322 308 Tm (publicly.) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 12 Tf 1 0 0 1 588 381 Tm (CHECK) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 14 Tf 1 0 0 1 588 348 Tm (The app records Google's) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 14 Tf 1 0 0 1 588 328 Tm (current moderation state.) Tj ET
+0.839 0.878 0.902 RG
+1 w 56 288 m 904 288 l S
+0.031 0.490 0.447 rg
+BT /F2 14 Tf 1 0 0 1 56 247 Tm (-) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 14 Tf 1 0 0 1 74 247.0 Tm (Requires an approved Google Cloud project, Reviews API enabled, and OAuth Desktop credentials) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 14 Tf 1 0 0 1 56 220.10000000000002 Tm (-) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 14 Tf 1 0 0 1 74 220.10000000000002 Tm (Signed-in account must manage the verified location; use exact GBP location and review IDs) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 14 Tf 1 0 0 1 56 193.20000000000005 Tm (-) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 14 Tf 1 0 0 1 74 193.20000000000005 Tm (A different existing owner reply is never replaced) Tj ET
+0.031 0.490 0.447 rg
+BT /F2 14 Tf 1 0 0 1 56 166.30000000000007 Tm (-) Tj ET
+0.078 0.149 0.239 rg
+BT /F1 14 Tf 1 0 0 1 74 166.30000000000007 Tm (Google can return Pending while moderation is in progress) Tj ET
+0.322 0.396 0.475 rg
+BT /F1 10 Tf 1 0 0 1 56 79 Tm (API guide: developers.google.com/my-business/content/reviews-api \(v1alpha\)) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 2872 >>
+stream
+0.063 0.141 0.227 rg
+0 0 960 540 re f
+0.294 0.820 0.722 rg
+BT /F2 11 Tf 1 0 0 1 54 492 Tm (OPERATIONS) Tj ET
+0.976 0.984 0.992 rg
+BT /F2 31 Tf 1 0 0 1 54 448 Tm (Clear statuses and actionable errors) Tj ET
+0.294 0.820 0.722 rg
+54 429 62 3 re f
+0.220 0.320 0.420 RG
+0.7 w 54 34 m 906 34 l S
+0.690 0.760 0.820 rg
+BT /F1 9 Tf 1 0 0 1 54 17 Tm (Agent 4 project  |  08 / 08) Tj ET
+0.294 0.820 0.722 rg
+BT /F2 12 Tf 1 0 0 1 56 391 Tm (REPORT FIELDS) Tj ET
+0.294 0.820 0.722 rg
+BT /F2 14 Tf 1 0 0 1 56 357 Tm (-) Tj ET
+0.976 0.984 0.992 rg
+BT /F1 14 Tf 1 0 0 1 74 357.0 Tm (Review, business, sentiment, response, language) Tj ET
+0.294 0.820 0.722 rg
+BT /F2 14 Tf 1 0 0 1 56 330.1 Tm (-) Tj ET
+0.976 0.984 0.992 rg
+BT /F1 14 Tf 1 0 0 1 74 330.1 Tm (Uniqueness score and guardrail status/reason) Tj ET
+0.294 0.820 0.722 rg
+BT /F2 14 Tf 1 0 0 1 56 303.2 Tm (-) Tj ET
+0.976 0.984 0.992 rg
+BT /F1 14 Tf 1 0 0 1 74 303.2 Tm (Approval and publishing status with timestamps) Tj ET
+0.294 0.820 0.722 rg
+BT /F2 14 Tf 1 0 0 1 56 276.29999999999995 Tm (-) Tj ET
+0.976 0.984 0.992 rg
+BT /F1 14 Tf 1 0 0 1 74 276.29999999999995 Tm (Processing date, similarity method, and error) Tj ET
+0.976 0.984 0.992 rg
+BT /F1 14 Tf 1 0 0 1 74 257.4 Tm (details) Tj ET
+0.220 0.320 0.420 RG
+0.8 w 488 407 m 488 148 l S
+0.294 0.820 0.722 rg
+BT /F2 12 Tf 1 0 0 1 532 391 Tm (EXAMPLE ERROR GUIDANCE) Tj ET
+0.294 0.820 0.722 rg
+BT /F2 14 Tf 1 0 0 1 532 357 Tm (-) Tj ET
+0.976 0.984 0.992 rg
+BT /F1 14 Tf 1 0 0 1 550 357.0 Tm (Rate limit or quota: wait, then check API) Tj ET
+0.976 0.984 0.992 rg
+BT /F1 14 Tf 1 0 0 1 550 338.1 Tm (usage) Tj ET
+0.294 0.820 0.722 rg
+BT /F2 14 Tf 1 0 0 1 532 311.2 Tm (-) Tj ET
+0.976 0.984 0.992 rg
+BT /F1 14 Tf 1 0 0 1 550 311.2 Tm (Permission denied: check account access and) Tj ET
+0.976 0.984 0.992 rg
+BT /F1 14 Tf 1 0 0 1 550 292.29999999999995 Tm (API setup) Tj ET
+0.294 0.820 0.722 rg
+BT /F2 14 Tf 1 0 0 1 532 265.4 Tm (-) Tj ET
+0.976 0.984 0.992 rg
+BT /F1 14 Tf 1 0 0 1 550 265.4 Tm (Review not found: verify location and review) Tj ET
+0.976 0.984 0.992 rg
+BT /F1 14 Tf 1 0 0 1 550 246.5 Tm (IDs) Tj ET
+0.294 0.820 0.722 rg
+BT /F2 14 Tf 1 0 0 1 532 219.59999999999997 Tm (-) Tj ET
+0.976 0.984 0.992 rg
+BT /F1 14 Tf 1 0 0 1 550 219.59999999999997 Tm (Network timeout: reconnect and retry; verify) Tj ET
+0.976 0.984 0.992 rg
+BT /F1 14 Tf 1 0 0 1 550 200.7 Tm (GBP before repeating an uncertain publish) Tj ET
+0.820 0.880 0.920 rg
+BT /F1 14 Tf 1 0 0 1 56 114 Tm (Excel intake and optional GBP publishing are implemented. Direct GBP review fetching and a REST intake API are) Tj ET
+0.820 0.880 0.920 rg
+BT /F1 14 Tf 1 0 0 1 56 94 Tm (not part of this prototype.) Tj ET
+0.680 0.770 0.840 rg
+BT /F1 9 Tf 1 0 0 1 56 61 Tm (Source: Agent 4 project README and code; requirements brief, pp. 7-11. Google Reviews API guide: developers.google.com/my-business/content/reviews-api) Tj ET
+endstream
+endobj
+xref
+0 21
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000168 00000 n 
+0000000265 00000 n 
+0000000367 00000 n 
+0000000503 00000 n 
+0000001481 00000 n 
+0000001617 00000 n 
+0000004113 00000 n 
+0000004250 00000 n 
+0000007481 00000 n 
+0000007619 00000 n 
+0000010164 00000 n 
+0000010302 00000 n 
+0000012697 00000 n 
+0000012835 00000 n 
+0000015308 00000 n 
+0000015446 00000 n 
+0000017743 00000 n 
+0000017881 00000 n 
+trailer
+<< /Size 21 /Root 1 0 R >>
+startxref
+20806
+%%EOF

@@ -1,0 +1,9 @@
+.env
+.gbp_token.json
+credentials.json
+agent4.sqlite3
+agent4.sqlite3-shm
+agent4.sqlite3-wal
+__pycache__/
+venv/
+agent_env/
